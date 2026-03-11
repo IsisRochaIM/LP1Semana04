@@ -1,2 +1,4 @@
 <Solution>
+  <Project Path="BatterDecorator/BatterDecorator.csproj" />
+  <Project Path="BetterDecorator/BetterDecorator.csproj" />
 </Solution>
